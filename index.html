@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Journey of Data</title>
+<meta name="claude:search" content="An animated, colourful explainer showing how a message, photo, voice note, video, file or live video call travels from your phone through encryption, packets, Wi-Fi, internet provider, routers and servers to a friend's phone. Choose the type and size and compare packets and time. Teaches networking and how the internet works.">
+<link rel="stylesheet" href="style.css"></head><body>
+<h1>Journey of Data</h1>
+<p class="sub">Pick what you send and watch how it travels</p>
+<div id="ctl"><div id="tabs"></div>
+<div class="r2"><input id="msg" maxlength="48" value="Hello friend! 👋" aria-label="Your message"><input id="sl" type="range" aria-label="Size"><span id="lab"></span>
+<select id="spd"><option value="1.6">🐢</option><option value="1" selected>🚶</option><option value=".5">🚀</option></select><button id="go">Send ➤</button></div></div>
+<div id="map"><div id="line"></div><div id="env">✉️</div></div>
+<div id="sum"></div>
+<div id="cmp"><h2>📊 How they compare</h2><div id="rows"></div></div>
+<script src="script.js" defer></script></body></html>
